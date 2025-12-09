@@ -1,0 +1,428 @@
+/* -----------------------------------------
+   GLOBAL STYLES
+----------------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f7f9fc;
+  color: #222;
+  line-height: 1.7;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* -----------------------------------------
+   HEADER
+----------------------------------------- */
+.header {
+  background: #ffffff;
+  padding: 15px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav a {
+  margin-left: 25px;
+  font-size: 16px;
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav a:hover {
+  color: #0066ff;
+}
+
+/* -----------------------------------------
+   HERO SECTION
+----------------------------------------- */
+.hero {
+  padding: 70px 0;
+  background: linear-gradient(135deg, #d5e3ff, #ffffff);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.hero-text h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.hero-sub {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.hero-buttons {
+  margin-bottom: 20px;
+}
+
+.btn-primary,
+.btn-outline {
+  padding: 12px 22px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 8px;
+  border: none;
+}
+
+.btn-primary {
+  background: #0066ff;
+  color: #fff;
+  margin-right: 10px;
+}
+
+.btn-primary:hover {
+  background: #0052cc;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid #0066ff;
+  color: #0066ff;
+}
+
+.btn-outline:hover {
+  background: #0066ff;
+  color: white;
+}
+
+.hero-features li {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* -----------------------------------------
+   MAIN GRID
+----------------------------------------- */
+.main-grid {
+  margin-top: 60px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+}
+
+.faq-search-container {
+  position: relative;
+  width: 100%;
+  margin: 20px 0 30px;
+}
+
+.faq-search-container input {
+  width: 100%;
+  padding: 14px 45px 14px 20px;
+  font-size: 16px;
+  border-radius: 50px;
+  border: 1px solid #ddd;
+  background-color: #fff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.faq-search-container input:focus {
+  border-color: #007bff;
+  box-shadow: 0 8px 25px rgba(0, 123, 255, 0.15);
+}
+
+.search-icon {
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  color: #666;
+  pointer-events: none;
+}
+
+/* -----------------------------------------
+   MANUAL HELP SEARCH BAR (NON-FAQ)
+----------------------------------------- */
+.help-search-container {
+  position: relative;
+  width: 380px;      
+  max-width: 90%;
+  margin: 20px auto 30px;   
+}
+
+.help-search-container input {
+  width: 100%;
+  padding: 12px 40px 12px 18px;
+  font-size: 15px;
+  border-radius: 30px;
+  border: 1px solid #ddd;
+  background-color: #ffffff;
+  outline: none;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: 0.3s ease;
+}
+
+.help-search-container input:focus {
+  border-color: #007bff;
+  box-shadow: 0 4px 20px rgba(0, 123, 255, 0.2);
+}
+
+.help-search-icon {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 17px;
+  color: #666;
+  pointer-events: none;
+}
+
+
+/* -----------------------------------------
+   FAQ SECTION
+----------------------------------------- */
+.faq-section h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.faq-item {
+  width: 100%;
+  text-align: left;
+  padding: 15px 18px;
+  background: white;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.07);
+}
+
+.faq-item:hover {
+  background: #eaf1ff;
+}
+
+/* -----------------------------------------
+   SUPPORT SIDEBAR
+----------------------------------------- */
+.support-sidebar h2 {
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.support-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.support-link {
+  display: block;
+  margin: 10px 0;
+  padding: 10px;
+  background: #eaf1ff;
+  color: #0066ff;
+  border-radius: 6px;
+  text-decoration: none;
+  text-align: center;
+  font-weight: 500;
+}
+
+.support-link:hover {
+  background: #d6e4ff;
+}
+
+.resource-link {
+  display: block;
+  margin: 8px 0;
+  color: #444;
+  text-decoration: none;
+}
+
+/* -----------------------------------------
+   CHAT WIDGET
+----------------------------------------- */
+.chat-widget {
+  position: fixed;
+  bottom: 95px;
+  right: 30px;
+  width: 320px;
+  height: 420px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 5px 18px rgba(0,0,0,0.15);
+  display: none;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 200;
+}
+
+.chat-header {
+  padding: 12px 15px;
+  background: #0066ff;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chat-header .sub {
+  font-size: 12px;
+}
+
+.close-chat {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.chat-body {
+  flex: 1;
+  padding: 12px;
+  overflow-y: auto;
+  background: #f3f6fc;
+}
+
+.msg {
+  padding: 10px 14px;
+  margin: 10px 0;
+  max-width: 85%;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.msg.bot {
+  background: #e1e9ff;
+  align-self: flex-start;
+}
+
+.msg.user {
+  background: #0066ff;
+  color: white;
+  align-self: flex-end;
+}
+
+.chat-footer {
+  padding: 10px;
+  background: white;
+}
+
+.quick-questions button {
+  padding: 6px 10px;
+  margin-right: 5px;
+  background: #e1e9ff;
+  border-radius: 6px;
+  border: none;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.quick-questions button:hover {
+  background: #cddaff;
+}
+
+#chatForm {
+  display: flex;
+  margin-top: 8px;
+}
+
+#chatInput {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.send-btn {
+  margin-left: 5px;
+  background: #0066ff;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+}
+
+/* -----------------------------------------
+   FLOATING HELP BUTTON
+----------------------------------------- */
+.floating-help {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: #0066ff;
+  color: white;
+  width: 55px;
+  height: 55px;
+  border: none;
+  border-radius: 50%;
+  font-size: 26px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  z-index: 150;
+}
+
+.floating-help:hover {
+  background: #004fcc;
+}
+
+/* -----------------------------------------
+   FOOTER
+----------------------------------------- */
+.footer {
+  margin-top: 70px;
+  padding: 30px 0;
+  background: #fff;
+  border-top: 1px solid #eee;
+  text-align: center;
+}
+
+.footer nav a {
+  margin: 0 12px;
+  color: #444;
+  text-decoration: none;
+}
+
+.footer nav a:hover {
+  color: #0066ff;
+}
+
+/* -----------------------------------------
+   RESPONSIVE
+----------------------------------------- */
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .main-grid { grid-template-columns: 1fr; }
+  .chat-widget { width: 95%; right: 2.5%; }
+}
+

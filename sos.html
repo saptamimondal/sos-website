@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gesture-Based SOS | Help Center</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<!-- -----------------------------------------
+     HEADER
+----------------------------------------- -->
+<header class="header">
+  <div class="container nav-container">
+    <img 
+      src="data:image/jpeg;base64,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"
+      alt="SOS Logo"
+      style="width: 80px; height: 55px;"
+    />
+
+    <nav class="nav">
+      <a href="#">Home</a>
+      <a href="#">Features</a>
+      <a href="#">Support</a>
+      <a href="#">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- -----------------------------------------
+     HERO
+----------------------------------------- -->
+<section class="hero">
+  <div class="container hero-grid">
+
+    <div class="hero-text">
+      <h1>SOS Safety Assistant</h1>
+      <p class="hero-sub">
+        Quick emergency alerts with smart gesture recognition.  
+        Simple • Fast • Reliable.
+      </p>
+
+      <div class="hero-buttons">
+        <button class="btn-primary">Download App</button>
+        <button class="btn-outline">Learn More</button>
+      </div>
+
+      <ul class="hero-features">
+        <li>✔ Trigger alert with hand gestures</li>
+        <li>✔ Auto-send location to emergency contacts</li>
+        <li>✔ Background monitoring available</li>
+      </ul>
+    </div>
+
+    <div class="hero-image">
+      <img 
+        src="https://wbl.worldbank.org/content/dam/sites/wbl/img/780x439/WBL2024-WomensSafety-780X439.jpg"
+        alt="Emergency Safety App"
+      >
+    </div>
+
+    <!-- Manual Help Search Bar -->
+<div class="help-search-container">
+  <input 
+    type="text" 
+    id="helpSearch"
+    placeholder="Search help topics, guides, or issues..."
+  />
+  <span class="help-search-icon">🔍</span>
+</div>
+  </div>
+</section>
+
+
+
+<!-- -----------------------------------------
+     MAIN CONTENT
+----------------------------------------- -->
+<div class="container main-grid">
+
+  <!-- FAQ SECTION -->
+  <section class="faq-section">
+    <h2>Frequently Asked Questions</h2>
+
+    <button class="faq-item" onclick="showAnswer('q1')">
+      How does the gesture detection work?
+    </button>
+    <button class="faq-item" onclick="showAnswer('q2')">
+      Does the app work without internet?
+    </button>
+    <button class="faq-item" onclick="showAnswer('q3')">
+      Can I add multiple emergency contacts?
+    </button>
+    <button class="faq-item" onclick="showAnswer('q4')">
+      Is my location securely shared?
+    </button>
+    <button class="faq-item" onclick="showAnswer('q5')">
+      How can I customize the SOS alert settings?
+    </button>
+    <button class="faq-item" onclick="showAnswer('q6')">
+      What should I do if I accidentally trigger an SOS alert?
+    </button>
+
+    <div id="faq-answer" style="margin-top:20px; padding:20px; background:white; border-radius:12px; display:none;"></div>
+  </section>
+
+  <!-- SUPPORT SIDEBAR -->
+  <aside class="support-sidebar">
+    <h2>Support Options</h2>
+
+    <div class="support-card">
+      <h3>Contact Us</h3>
+      <a class="support-link" href="#">
+        📞 Emergency Helpline Support
+      </a>
+      <a class="support-link" href="#">
+        📧 Email Support
+      </a>
+    </div>
+
+    <div class="support-card">
+      <h3>Useful Resources</h3>
+
+      <a class="resource-link" href="#">
+        ▶ App Setup Guide
+      </a>
+      <a class="resource-link" href="#">
+        ▶ Privacy & Data Policy
+      </a>
+      <a class="resource-link" href="#">
+        ▶ Emergency Numbers (India)
+      </a>
+    </div>
+  </aside>
+</div>
+
+<!-- -----------------------------------------
+     CHAT WIDGET
+----------------------------------------- -->
+<div class="chat-widget" id="chatWidget">
+
+  <div class="chat-header">
+    <div>
+      <strong>Support Bot</strong>
+      <div class="sub">Always here to help</div>
+    </div>
+
+    <button class="close-chat" onclick="toggleChat()">×</button>
+  </div>
+
+  <div class="chat-body" id="chatBody"></div>
+
+  <div class="chat-footer">
+    <div class="quick-questions">
+      <button onclick="sendQuick('How to use SOS gesture?')">SOS Gesture</button>
+      <button onclick="sendQuick('How to add contacts?')">Contacts</button>
+      <button onclick="sendQuick('Is location tracking safe?')">Location</button>
+    </div>
+
+    <form id="chatForm" onsubmit="return sendMsg()">
+      <input id="chatInput" type="text" placeholder="Type a message..." />
+      <button type="submit" class="send-btn">Send</button>
+    </form>
+  </div>
+</div>
+
+<!-- Floating chat button -->
+<button class="floating-help" onclick="toggleChat()">💬</button>
+
+<!-- -----------------------------------------
+     FOOTER
+----------------------------------------- -->
+<footer class="footer">
+  <nav>
+    <a href="#">Terms</a>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Help</a>
+  </nav>
+  <p>© 2025 Gesture SOS — All Rights Reserved</p>
+</footer>
+
+<!-- -----------------------------------------
+     SCRIPT
+----------------------------------------- -->
+<script>
+const searchInput = document.getElementById("helpSearch");
+
+searchInput.addEventListener("keypress", function (e) {
+  if (e.key === "Enter") {
+    const query = searchInput.value;
+    alert("Searching for: " + query);
+  }
+});
+
+
+function toggleChat() {
+  const w = document.getElementById("chatWidget");
+  w.style.display = (w.style.display === "flex") ? "none" : "flex";
+}
+
+function sendMsg() {
+  const input = document.getElementById("chatInput");
+  if (!input.value.trim()) return false;
+
+  addMessage(input.value, "user");
+
+  setTimeout(() => {
+    addMessage("Thank you! Our support team will respond shortly.", "bot");
+  }, 600);
+
+  input.value = "";
+  return false;
+}
+
+function sendQuick(text) {
+  addMessage(text, "user");
+
+  setTimeout(() => {
+    addMessage("Here is the information regarding: " + text, "bot");
+  }, 600);
+}
+
+function addMessage(msg, type) {
+  const body = document.getElementById("chatBody");
+  const div = document.createElement("div");
+  div.className = "msg " + type;
+  div.innerText = msg;
+  body.appendChild(div);
+  body.scrollTop = body.scrollHeight;
+}
+
+function showAnswer(q) {
+  const ans = document.getElementById("faq-answer");
+  ans.style.display = "block";
+
+  const answers = {
+    q1: "The app uses accelerometer and gyroscope sensors to detect a predefined gesture (shake / flick).",
+    q2: "Yes! SOS triggering works offline, but sending alerts requires mobile network or Wi-Fi.",
+    q3: "Absolutely. You can add unlimited emergency contacts for alerts.",
+    q4: "Your location is encrypted and only shared with the contacts you select.",
+    q5: "You can customize your SOS alert settings in the app’s settings menu, where you can adjust trigger sensitivity and notification preferences.",
+    q6: "If an SOS alert is triggered accidentally, you can cancel it by tapping the Cancel Aler button within the app, which will notify your emergency contacts that the alert was not intentional."
+  };
+
+  ans.innerHTML = "<strong>Answer:</strong><br><br>" + answers[q];
+}
+</script>
+
+</body>
+</html>
